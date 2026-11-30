@@ -1,0 +1,251 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SwiftResolve — Voice &amp; Screenshot Troubleshooter</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="517d09823bac1cc1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#10B981',
+        'success-text': '#047857',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#065F46',
+        'warning': '#F59E0B',
+        'warning-text': '#B45309',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#92400E',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEF2F2',
+        'on-error-container': '#991B1B',
+        'light-primary': '#2563EB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EFF6FF',
+        'light-on-primary-container': '#1E40AF',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-background': '#0B1326',
+        'dark-on-background': '#DAE2FD',
+        'dark-surface': '#131B2E',
+        'dark-surface-container-low': '#171F33',
+        'dark-surface-container': '#222A3D',
+        'dark-surface-container-high': '#2D3449',
+        'dark-on-surface': '#DAE2FD',
+        'dark-on-surface-variant': '#C7C4D8',
+        'dark-outline': '#918FA1',
+        'dark-outline-variant': '#464555',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes voicePulse {
+      0%, 100% { transform: scaleY(0.45); opacity: 0.7; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+    .wave-bar { animation: voicePulse 1.1s ease-in-out infinite; transform-origin: center; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-background relative flex flex-col justify-between overflow-hidden">
+
+    <!-- Background Chat Screen Context (Dimmed by scrim behind bottom sheet) -->
+    <div aria-hidden="true" class="flex flex-col pointer-events-none select-none">
+      <header class="bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-sm flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[22px]">arrow_back</span>
+          <span class="font-title text-title-sm text-light-on-surface">AI Support • Instant Mode</span>
+        </div>
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container font-label text-label-md">Human Agent</span>
+      </header>
+      <div class="px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+        <div class="self-end bg-light-primary text-light-on-primary rounded-lg px-gutter-lg py-gutter-md">
+          <p class="font-body text-body-md">I was charged twice for order #SR-8492 at checkout.</p>
+        </div>
+        <div class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-lg">
+          <p class="font-title text-title-md text-light-on-surface">Duplicate Charge Found</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrim Overlay -->
+    <div class="absolute inset-0 bg-light-on-background/45 z-10" aria-hidden="true"></div>
+
+    <!-- Modal Bottom Sheet -->
+    <section role="dialog" aria-modal="true" aria-labelledby="sheet-title" class="relative z-20 mt-auto bg-light-surface rounded-t-xl border-t border-light-outline-variant shadow-xl px-page-margin pt-gutter-md pb-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Drag Handle -->
+      <div class="flex justify-center">
+        <span class="w-10 h-1 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+      </div>
+
+      <!-- Sheet Header -->
+      <header class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded-full bg-light-primary-container text-light-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">graphic_eq</span>
+          </span>
+          <div>
+            <h1 id="sheet-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Voice &amp; Visual Troubleshooter</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Listening &amp; scanning screenshot...</p>
+          </div>
+        </div>
+        <a href="../fast-resolution-chat/FastResolutionChat.html" aria-label="Close troubleshooter sheet" class="inline-flex items-center justify-center w-12 h-12 rounded-full text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">close</span>
+        </a>
+      </header>
+
+      <!-- Live Animated Voice Waveform + Real-Time Speech-to-Text -->
+      <div class="bg-light-surface-container-low rounded-lg border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary flex items-center gap-gutter-xs">
+            <span class="w-2 h-2 rounded-full bg-light-primary" aria-hidden="true"></span>
+            Live Voice Input
+          </span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">00:04</span>
+        </div>
+
+        <!-- Animated Waveform Bars -->
+        <div class="flex items-center justify-center gap-gutter-xs h-10" aria-hidden="true">
+          <span class="wave-bar w-1 h-4 rounded-full bg-light-primary" style="animation-delay: 0ms;"></span>
+          <span class="wave-bar w-1 h-7 rounded-full bg-light-primary" style="animation-delay: 120ms;"></span>
+          <span class="wave-bar w-1 h-10 rounded-full bg-light-primary" style="animation-delay: 240ms;"></span>
+          <span class="wave-bar w-1 h-6 rounded-full bg-light-primary" style="animation-delay: 360ms;"></span>
+          <span class="wave-bar w-1 h-9 rounded-full bg-light-primary" style="animation-delay: 480ms;"></span>
+          <span class="wave-bar w-1 h-5 rounded-full bg-light-primary" style="animation-delay: 160ms;"></span>
+          <span class="wave-bar w-1 h-10 rounded-full bg-light-primary" style="animation-delay: 280ms;"></span>
+          <span class="wave-bar w-1 h-7 rounded-full bg-light-primary" style="animation-delay: 400ms;"></span>
+          <span class="wave-bar w-1 h-4 rounded-full bg-light-primary" style="animation-delay: 80ms;"></span>
+          <span class="wave-bar w-1 h-8 rounded-full bg-light-primary" style="animation-delay: 200ms;"></span>
+          <span class="wave-bar w-1 h-5 rounded-full bg-light-primary" style="animation-delay: 320ms;"></span>
+        </div>
+
+        <!-- Speech-to-Text Preview -->
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+          “My checkout page keeps showing a 404 error when I tap pay, and now I see two pending charges.”
+        </p>
+      </div>
+
+      <!-- Uploaded Error Screenshot Thumbnail + Auto-Detected Issue Tags -->
+      <div class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-md flex items-start gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAoyES4kx5bE2z877wzAZDvx8EHfMDNb75PJ1sxAUe4wvnf0DH7DCUimpIzqvTIpX5vihT5qGtz8dgvKpp_zhAgCnWmZf5163EyRPNm8zpu1FSTXzUTByYzrN4nB4Y-AGcJVxsU0U4nLqiFJvHtUfr6wentsRo0vsFxdtRTvPfkgNe9EgwQHDJKSNJoRKI2KQ5SIlUWFjv0se-ln8kFG0_G37iUbm42bBbm5_8QS510mnMOB7KNgdTKcJ_sWfXNA" alt="Uploaded checkout Error 404 screenshot" class="w-20 h-24 rounded-md object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="cffeeb799d13ed01===../../images/error_404_screenshot.jpg">
+        <div class="flex-1 flex flex-col gap-gutter-sm min-w-0">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Screenshot Scan</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-success-text">98% match</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Auto-detected issues:</p>
+          <div class="flex flex-wrap gap-gutter-xs">
+            <!-- COMPONENT: chip-input -->
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs min-h-[32px] pl-gutter-md pr-gutter-sm py-gutter-xs rounded-full bg-error-container text-on-error-container font-label">
+              <span data-design-text-token="label-md" class="text-label-md">Error 404 detected</span>
+              <button type="button" aria-label="Remove Error 404 detected tag" class="inline-flex items-center justify-center w-5 h-5 rounded-full hover:bg-light-surface">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+              </button>
+            </span>
+
+            <!-- COMPONENT: chip-input-info -->
+            <span data-component-id="chip-input-info" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs min-h-[32px] pl-gutter-md pr-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label">
+              <span data-design-text-token="label-md" class="text-label-md">Checkout API</span>
+              <button type="button" aria-label="Remove Checkout API tag" class="inline-flex items-center justify-center w-5 h-5 rounded-full hover:bg-light-surface">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+              </button>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Primary CTA -->
+      <a href="../fast-resolution-chat/FastResolutionChat.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[52px] px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label shadow-sm hover:opacity-95 active:scale-[0.98] transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bolt</span>
+        <span data-design-text-token="label-lg" class="text-label-lg">Diagnose &amp; Fix Now</span>
+      </a>
+    </section>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SwiftResolve — Quick-Assist Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="517d09823bac1cc1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#10B981',
+        'success-text': '#047857',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#065F46',
+        'warning': '#F59E0B',
+        'warning-text': '#B45309',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#92400E',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEF2F2',
+        'on-error-container': '#991B1B',
+        'light-primary': '#2563EB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EFF6FF',
+        'light-on-primary-container': '#1E40AF',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-background': '#0B1326',
+        'dark-on-background': '#DAE2FD',
+        'dark-surface': '#131B2E',
+        'dark-surface-container-low': '#171F33',
+        'dark-surface-container': '#222A3D',
+        'dark-surface-container-high': '#2D3449',
+        'dark-on-surface': '#DAE2FD',
+        'dark-on-surface-variant': '#C7C4D8',
+        'dark-outline': '#918FA1',
+        'dark-outline-variant': '#464555',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-background flex flex-col">
+
+    <!-- Top App Bar -->
+    <header class="sticky top-0 z-20 bg-light-background px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+        </div>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">SwiftResolve</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: badge-success -->
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label">
+          <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+          <span data-design-text-token="label-md" class="text-label-md tabular-nums">Avg. fix: 15s</span>
+        </span>
+
+        <button type="button" aria-label="Open user profile" class="w-12 h-12 rounded-full flex items-center justify-center hover:bg-light-surface-container transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUOw4cp9D4Fpafclr0V67H5ROMRcLS4iAaiF6_whKQ-KTCpeAp6knPU0X0MQ1TVIporJsMdddARGoPqHjhjvkutkDIi4zN5MLtketiBL51D7fxoa86c5N3hI3623LAsCpLkJCM72YUGP72PMKUCY9Rnw4dCp7rznpaApZGgwsqhS8q_ptC8XI1Uo4OgMsZV_VgGVfCsb_fivE1baMkCdVhbRkGU6IHjGYfineqJN6OK9cWkGg" alt="Maya Lin profile" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="04e7e9b408f64e08===../../images/user_avatar.jpg">
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pb-gutter-xl flex flex-col gap-section">
+
+      <!-- Zero-Typing Entry Prompt & Search Bar -->
+      <section aria-label="Ask SwiftResolve" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">What can we fix in seconds?</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Tap a shortcut below, speak, or snap an error screenshot.</p>
+        </div>
+
+        <!-- COMPONENT: searchbar-standard -->
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-gutter-xs bg-light-surface border border-light-outline-variant rounded-full pl-gutter-lg pr-gutter-xs min-h-[56px] shadow-sm focus-within:border-light-primary focus-within:ring-2 focus-within:ring-light-primary-container">
+          <span class="material-symbols-outlined text-[22px] text-light-primary shrink-0" aria-hidden="true">auto_awesome</span>
+          <input id="home-ask-input" type="search" aria-label="Ask SwiftResolve or describe your issue" placeholder="Describe issue or tap mic..." class="flex-1 bg-transparent border-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0 p-0">
+          <button type="button" aria-label="Voice input" class="inline-flex items-center justify-center w-12 h-12 rounded-full text-light-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">mic</span>
+          </button>
+          <button type="button" aria-label="Upload or capture error screenshot" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-primary-container text-light-primary hover:opacity-90 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">photo_camera</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- 1-Tap Instant Fixes 2x2 Grid -->
+      <section aria-labelledby="instant-fixes-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="instant-fixes-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">1-Tap Instant Fixes</h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Zero typing</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <!-- COMPONENT: card-interactive -->
+          <a href="../fast-resolution-chat/FastResolutionChat.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md min-h-[128px] transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">local_shipping</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Track Order</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">~8s fix</p>
+            </div>
+          </a>
+
+          <!-- COMPONENT: card-interactive -->
+          <a href="../fast-resolution-chat/FastResolutionChat.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md min-h-[128px] transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="w-11 h-11 rounded-md bg-success-container text-success-text flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">currency_exchange</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Instant Refund</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">~12s fix</p>
+            </div>
+          </a>
+
+          <!-- COMPONENT: card-interactive -->
+          <a href="../fast-resolution-chat/FastResolutionChat.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md min-h-[128px] transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">passkey</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Account Access</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">~10s fix</p>
+            </div>
+          </a>
+
+          <!-- COMPONENT: card-interactive -->
+          <a href="../fast-resolution-chat/FastResolutionChat.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md min-h-[128px] transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="w-11 h-11 rounded-md bg-warning-container text-warning-text flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">receipt_long</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Billing Error</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">~15s fix</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Active & Recent Queries -->
+      <section aria-labelledby="recent-queries-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="recent-queries-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Active &amp; Recent Queries</h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">3 items</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../fast-resolution-chat/FastResolutionChat.html" class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md min-h-[68px] hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-10 h-10 rounded-full bg-warning-container text-warning-text flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">sync_problem</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Duplicate charge</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">#SR-8492 • 2m ago</span>
+              </div>
+            </div>
+            <!-- COMPONENT: badge-warning -->
+            <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label shrink-0">
+              <span class="w-2 h-2 rounded-full bg-warning" aria-hidden="true"></span>
+              <span data-design-text-token="label-md" class="text-label-md whitespace-nowrap">In Progress</span>
+            </span>
+          </a>
+
+          <a href="../fast-resolution-chat/FastResolutionChat.html" class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md min-h-[68px] hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-10 h-10 rounded-full bg-success-container text-success-text flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Express parcel rerouted</span>
+                <span data-design-text-token="body-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">#SR-8410 • Fixed in 11s</span>
+              </div>
+            </div>
+            <!-- COMPONENT: badge-success -->
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label shrink-0">
+              <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+              <span data-design-text-token="label-md" class="text-label-md whitespace-nowrap">Resolved</span>
+            </span>
+          </a>
+
+          <a href="../fast-resolution-chat/FastResolutionChat.html" class="bg-light-surface rounded-lg border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md min-h-[68px] hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-10 h-10 rounded-full bg-success-container text-success-text flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">2FA backup code reset</span>
+                <span data-design-text-token="body-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">#SR-8304 • Fixed in 9s</span>
+              </div>
+            </div>
+            <!-- COMPONENT: badge-success -->
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label shrink-0">
+              <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+              <span data-design-text-token="label-md" class="text-label-md whitespace-nowrap">Resolved</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+
+</body></html>
